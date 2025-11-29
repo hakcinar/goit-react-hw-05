@@ -1,0 +1,23 @@
+.navContainer {
+  border-bottom: 1px solid #dee2e6;
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+}
+
+.nav {
+  width: 100%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 20px 40px;
+}
+.nav a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 18px;
+}
+.nav a.active {
+  color: red;
+}

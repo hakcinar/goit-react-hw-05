@@ -1,0 +1,13 @@
+.searchButton {
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.searchInput {
+  padding: 8px 2px;
+  border-radius: 4px;
+  width: 300px;
+}
+.movieList {
+  padding: 5px 30px;
+}
